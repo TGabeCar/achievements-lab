@@ -33,3 +33,10 @@ gh pr merge BRANCH --merge --delete-branch
 ```bash
 gh release create v1.0.0 --notes NOTES
 ```
+
+## Actions
+
+```bash
+gh run list -L5
+gh run watch ID --exit-status
+```
