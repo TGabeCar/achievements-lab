@@ -46,3 +46,10 @@ gh run watch ID --exit-status
 ```bash
 gh search repos QUERY --sort stars
 ```
+
+## API
+
+```bash
+gh api user --jq .login
+gh api graphql -f query=...
+```
