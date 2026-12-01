@@ -59,3 +59,9 @@ gh api graphql -f query=...
 ```bash
 gh label create NAME --color HEX
 ```
+
+## Discussions
+
+```bash
+Use GraphQL: addDiscussionComment, markDiscussionCommentAsAnswer
+```
