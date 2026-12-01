@@ -40,3 +40,9 @@ gh release create v1.0.0 --notes NOTES
 gh run list -L5
 gh run watch ID --exit-status
 ```
+
+## Search
+
+```bash
+gh search repos QUERY --sort stars
+```
