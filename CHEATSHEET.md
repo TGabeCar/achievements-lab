@@ -13,3 +13,10 @@ gh auth refresh -s user
 gh repo create NAME --public --source . --push
 gh repo edit --add-topic TOPIC
 ```
+
+## Issues
+
+```bash
+gh issue create -t TITLE -b BODY
+gh issue close N
+```
