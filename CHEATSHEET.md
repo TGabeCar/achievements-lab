@@ -53,3 +53,9 @@ gh search repos QUERY --sort stars
 gh api user --jq .login
 gh api graphql -f query=...
 ```
+
+## Labels
+
+```bash
+gh label create NAME --color HEX
+```
