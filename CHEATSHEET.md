@@ -27,3 +27,9 @@ gh issue close N
 gh pr create -B main -H BRANCH
 gh pr merge BRANCH --merge --delete-branch
 ```
+
+## Releases
+
+```bash
+gh release create v1.0.0 --notes NOTES
+```
