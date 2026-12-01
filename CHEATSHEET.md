@@ -20,3 +20,10 @@ gh repo edit --add-topic TOPIC
 gh issue create -t TITLE -b BODY
 gh issue close N
 ```
+
+## Pull requests
+
+```bash
+gh pr create -B main -H BRANCH
+gh pr merge BRANCH --merge --delete-branch
+```
